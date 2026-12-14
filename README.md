@@ -66,3 +66,4 @@ Yes, the modeled signal path adds subtle harmonic character even when gain reduc
 Softube and FET Compressor are trademarks of Softube AB. This page is an unofficial quick-start reference and is not affiliated with or endorsed by Softube.
 
 <!-- m:ef8097ebfe -->
+
